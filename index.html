@@ -1,0 +1,1180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AHB & CO. — Accounts & Tax Consultants | Srinagar, J&K</title>
+<meta name="description" content="AHB & CO. — Premier Accounts & Tax Consultants in Srinagar. Tax Return Filing, GST & TDS Services, Accounting, Business Advisory. Numbers You Trust. Growth You Deserve.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+/* ======= TOKENS ======= */
+:root {
+  --ink:    #070E20;
+  --navy:   #0D1B3E;
+  --royal:  #1A3272;
+  --blue:   #2356C8;
+  --sky:    #4A7CF7;
+  --gold:   #C9A84C;
+  --gold2:  #E8C96A;
+  --cream:  #F7F5EE;
+  --white:  #FFFFFF;
+  --muted:  #8892A4;
+  --border: rgba(255,255,255,0.09);
+  --g-dark: linear-gradient(160deg,#070E20 0%,#0D1B3E 55%,#1A3272 100%);
+  --g-gold: linear-gradient(110deg,#C9A84C,#E8C96A,#C9A84C);
+  --g-blue: linear-gradient(110deg,#1A3272,#2356C8);
+  --shadow: 0 24px 64px rgba(7,14,32,.35);
+  --r: 16px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:'DM Sans',sans-serif;background:var(--white);color:var(--ink);overflow-x:hidden}
+
+/* ======= LOADER ======= */
+#loader{
+  position:fixed;inset:0;background:var(--ink);z-index:9999;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;
+  transition:opacity .6s ease,visibility .6s ease;
+}
+#loader.gone{opacity:0;visibility:hidden}
+.ld-logo{font-family:'Cormorant Garamond',serif;font-size:2.6rem;font-weight:700;color:#fff;letter-spacing:.06em}
+.ld-logo em{color:var(--gold);font-style:normal}
+.ld-bar{width:180px;height:2px;background:rgba(255,255,255,.1);border-radius:2px;overflow:hidden}
+.ld-fill{height:100%;background:var(--g-gold);animation:ld 1.4s ease forwards}
+@keyframes ld{from{width:0}to{width:100%}}
+
+/* ======= NAV ======= */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:800;
+  padding:22px 0;transition:all .35s ease;
+}
+nav.stuck{
+  background:rgba(7,14,32,.92);
+  backdrop-filter:blur(18px);
+  -webkit-backdrop-filter:blur(18px);
+  padding:14px 0;
+  box-shadow:0 4px 32px rgba(0,0,0,.3);
+}
+.nav-wrap{
+  max-width:1160px;margin:0 auto;padding:0 28px;
+  display:flex;align-items:center;justify-content:space-between;
+}
+.n-logo{
+  font-family:'Cormorant Garamond',serif;font-size:1.55rem;font-weight:700;
+  color:#fff;text-decoration:none;letter-spacing:.04em;
+}
+.n-logo em{color:var(--gold);font-style:normal}
+.n-links{display:flex;gap:32px;list-style:none}
+.n-links a{
+  color:rgba(255,255,255,.75);text-decoration:none;font-size:.875rem;
+  font-weight:500;letter-spacing:.02em;transition:color .25s;position:relative;
+}
+.n-links a::after{
+  content:'';position:absolute;bottom:-3px;left:0;width:0;height:1.5px;
+  background:var(--gold);transition:width .25s;
+}
+.n-links a:hover{color:#fff}
+.n-links a:hover::after{width:100%}
+.n-pay{
+  background:var(--g-gold);color:var(--navy)!important;
+  padding:9px 22px;border-radius:50px;font-weight:700!important;
+  font-size:.85rem!important;transition:box-shadow .25s,transform .25s!important;
+}
+.n-pay::after{display:none!important}
+.n-pay:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(201,168,76,.4)!important}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.hamburger span{display:block;width:22px;height:2px;background:#fff;transition:.3s}
+
+/* ======= HERO ======= */
+#hero{
+  min-height:100vh;background:var(--g-dark);
+  display:flex;align-items:center;position:relative;overflow:hidden;
+  padding:120px 0 80px;
+}
+.hero-grid{
+  position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+  background-size:70px 70px;
+}
+.hero-glow{
+  position:absolute;
+  border-radius:50%;filter:blur(100px);pointer-events:none;
+}
+.hero-glow.g1{width:600px;height:600px;background:rgba(35,86,200,.18);top:-100px;right:-100px}
+.hero-glow.g2{width:400px;height:400px;background:rgba(201,168,76,.1);bottom:-50px;left:-80px}
+.hero-wrap{
+  max-width:1160px;margin:0 auto;padding:0 28px;position:relative;z-index:2;
+  display:grid;grid-template-columns:1fr 420px;gap:60px;align-items:center;
+}
+.h-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(201,168,76,.12);border:1px solid rgba(201,168,76,.25);
+  color:var(--gold2);padding:7px 18px;border-radius:50px;
+  font-size:.78rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  margin-bottom:24px;
+}
+.h-title{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(2.6rem,5.5vw,4.2rem);font-weight:700;
+  color:#fff;line-height:1.1;margin-bottom:20px;
+}
+.h-title .gold-line{
+  background:var(--g-gold);-webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;background-clip:text;display:block;
+}
+.h-sub{
+  font-size:1.05rem;color:rgba(255,255,255,.6);line-height:1.75;
+  max-width:500px;margin-bottom:36px;
+}
+.h-btns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:50px}
+.btn-gold{
+  background:var(--g-gold);color:var(--navy);padding:14px 30px;
+  border-radius:50px;font-weight:700;font-size:.9rem;
+  text-decoration:none;display:inline-flex;align-items:center;gap:8px;
+  transition:transform .25s,box-shadow .25s;border:none;cursor:pointer;
+  font-family:'DM Sans',sans-serif;
+}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 12px 32px rgba(201,168,76,.4)}
+.btn-ghost{
+  background:transparent;color:#fff;padding:14px 30px;
+  border-radius:50px;font-weight:600;font-size:.9rem;
+  text-decoration:none;display:inline-flex;align-items:center;gap:8px;
+  border:1.5px solid rgba(255,255,255,.25);transition:all .25s;
+  font-family:'DM Sans',sans-serif;cursor:pointer;
+}
+.btn-ghost:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.5)}
+.h-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.h-stat{
+  background:rgba(255,255,255,.04);border:1px solid var(--border);
+  border-radius:var(--r);padding:20px;text-align:center;
+}
+.h-stat-n{
+  font-family:'Cormorant Garamond',serif;font-size:2.4rem;
+  font-weight:700;color:var(--gold);line-height:1;
+}
+.h-stat-l{font-size:.72rem;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.08em;margin-top:5px}
+
+/* Hero card */
+.hero-card{
+  background:rgba(255,255,255,.04);border:1px solid var(--border);
+  border-radius:20px;padding:32px;position:relative;
+  backdrop-filter:blur(10px);
+}
+.hero-card::before{
+  content:'';position:absolute;inset:-1px;border-radius:20px;
+  background:linear-gradient(135deg,rgba(201,168,76,.2),transparent 60%,rgba(35,86,200,.15));
+  z-index:-1;
+}
+.hc-label{
+  font-size:.72rem;font-weight:700;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--gold);margin-bottom:18px;
+}
+.hc-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.hc-pill{
+  background:rgba(35,86,200,.18);border:1px solid rgba(35,86,200,.3);
+  color:#93b3f7;padding:6px 14px;border-radius:50px;
+  font-size:.78rem;font-weight:500;
+}
+.hc-info{display:flex;flex-direction:column;gap:12px}
+.hc-row{display:flex;align-items:flex-start;gap:12px;color:rgba(255,255,255,.7);font-size:.85rem;line-height:1.5}
+.hc-icon{
+  width:34px;height:34px;border-radius:10px;
+  background:rgba(201,168,76,.12);border:1px solid rgba(201,168,76,.2);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--gold);font-size:.8rem;flex-shrink:0;
+}
+
+/* ======= TICKER ======= */
+.ticker{background:var(--g-gold);padding:13px 0;overflow:hidden}
+.ticker-track{
+  display:flex;white-space:nowrap;
+  animation:tick 28s linear infinite;
+}
+.ticker-item{
+  display:inline-flex;align-items:center;gap:10px;
+  font-weight:700;font-size:.8rem;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--navy);margin-right:50px;
+}
+.ticker-dot{width:5px;height:5px;background:var(--navy);border-radius:50%;opacity:.5}
+@keyframes tick{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* ======= SECTIONS ======= */
+section{padding:96px 0}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+.s-badge{
+  display:inline-block;background:rgba(35,86,200,.08);
+  border:1px solid rgba(35,86,200,.18);color:var(--blue);
+  padding:5px 16px;border-radius:50px;font-size:.73rem;
+  font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px;
+}
+.s-badge.gold{
+  background:rgba(201,168,76,.08);border-color:rgba(201,168,76,.25);color:var(--gold);
+}
+.s-title{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(2rem,4vw,2.9rem);font-weight:700;
+  color:var(--navy);line-height:1.18;margin-bottom:16px;
+}
+.s-title em{color:var(--blue);font-style:normal}
+.s-title.wh{color:#fff}
+.s-title.wh em{color:var(--gold2)}
+.s-sub{font-size:1.02rem;color:var(--muted);line-height:1.75;max-width:560px}
+.s-sub.wh{color:rgba(255,255,255,.6)}
+.center{text-align:center}.center .s-sub{margin:0 auto}
+
+/* ======= ABOUT ======= */
+#about{background:var(--cream)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.about-vis{position:relative;padding-bottom:50px}
+.about-main{
+  background:var(--g-dark);border-radius:20px;padding:44px;
+  color:#fff;position:relative;overflow:hidden;
+}
+.about-main::before{
+  content:'';position:absolute;top:-60px;right:-60px;width:200px;height:200px;
+  border-radius:50%;background:rgba(35,86,200,.12);
+}
+.am-icon{
+  width:58px;height:58px;border-radius:14px;
+  background:var(--g-gold);display:flex;align-items:center;
+  justify-content:center;color:var(--navy);font-size:1.4rem;margin-bottom:20px;
+}
+.am-title{
+  font-family:'Cormorant Garamond',serif;font-size:1.65rem;
+  font-weight:700;color:#fff;margin-bottom:10px;
+}
+.am-sub{font-size:.9rem;color:rgba(255,255,255,.6);line-height:1.7;margin-bottom:28px}
+.am-nums{display:flex;gap:32px}
+.am-num strong{
+  display:block;font-family:'Cormorant Garamond',serif;
+  font-size:2.2rem;font-weight:700;color:var(--gold);line-height:1;
+}
+.am-num span{font-size:.72rem;color:rgba(255,255,255,.5);text-transform:uppercase;letter-spacing:.08em}
+.about-float{
+  position:absolute;bottom:0;right:24px;
+  background:#fff;border-radius:14px;padding:16px 20px;
+  box-shadow:0 16px 48px rgba(7,14,32,.18);
+  display:flex;align-items:center;gap:12px;
+}
+.af-icon{
+  width:42px;height:42px;border-radius:10px;
+  background:var(--g-gold);display:flex;align-items:center;
+  justify-content:center;color:var(--navy);font-size:1.1rem;
+}
+.af-text strong{display:block;font-size:1.3rem;font-weight:700;color:var(--navy)}
+.af-text span{font-size:.75rem;color:var(--muted)}
+.about-checks{
+  display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:32px;
+}
+.ach{display:flex;align-items:center;gap:10px;font-size:.9rem;font-weight:600;color:var(--navy)}
+.ach-dot{
+  width:28px;height:28px;border-radius:8px;
+  background:rgba(35,86,200,.1);display:flex;align-items:center;
+  justify-content:center;color:var(--blue);font-size:.75rem;flex-shrink:0;
+}
+
+/* ======= SERVICES ======= */
+#services{background:#fff}
+.svc-grid{
+  display:grid;grid-template-columns:repeat(2,1fr);
+  gap:24px;margin-top:56px;
+}
+.svc-card{
+  border:1.5px solid #E8EBF3;border-radius:20px;padding:36px;
+  position:relative;overflow:hidden;transition:all .35s ease;
+  cursor:default;
+}
+.svc-card::after{
+  content:'';position:absolute;bottom:0;left:0;right:0;height:3px;
+  background:var(--g-blue);transform:scaleX(0);transition:transform .35s ease;
+  transform-origin:left;
+}
+.svc-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 20px 60px rgba(35,86,200,.12);
+  border-color:transparent;
+}
+.svc-card:hover::after{transform:scaleX(1)}
+.svc-icon{
+  width:60px;height:60px;border-radius:16px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.4rem;margin-bottom:22px;
+}
+.ic-b{background:rgba(35,86,200,.08);color:var(--blue)}
+.ic-g{background:rgba(201,168,76,.1);color:var(--gold)}
+.ic-d{background:rgba(13,27,62,.07);color:var(--navy)}
+.ic-gr{background:rgba(16,185,129,.08);color:#10b981}
+.svc-title{
+  font-family:'Cormorant Garamond',serif;font-size:1.45rem;
+  font-weight:700;color:var(--navy);margin-bottom:10px;
+}
+.svc-body{font-size:.9rem;color:var(--muted);line-height:1.75;margin-bottom:18px}
+.svc-tags{display:flex;flex-wrap:wrap;gap:7px}
+.svc-tag{
+  background:#F0F2F8;color:#5b6585;
+  padding:4px 12px;border-radius:50px;font-size:.75rem;font-weight:500;
+}
+
+/* ======= WHY ======= */
+#why{background:var(--g-dark);color:#fff;position:relative;overflow:hidden}
+#why::before{
+  content:'';position:absolute;right:-200px;top:-200px;
+  width:600px;height:600px;border-radius:50%;
+  background:rgba(35,86,200,.12);filter:blur(80px);
+}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center;margin-top:52px}
+.why-items{display:flex;flex-direction:column;gap:18px}
+.why-card{
+  display:flex;gap:18px;padding:22px;
+  background:rgba(255,255,255,.04);border:1px solid var(--border);
+  border-radius:var(--r);transition:all .3s;
+}
+.why-card:hover{background:rgba(255,255,255,.07);border-color:rgba(201,168,76,.25);transform:translateX(6px)}
+.wc-icon{
+  width:48px;height:48px;border-radius:13px;
+  background:var(--g-gold);display:flex;align-items:center;
+  justify-content:center;color:var(--navy);font-size:1.15rem;flex-shrink:0;
+}
+.wc-title{font-size:1rem;font-weight:700;color:#fff;margin-bottom:5px}
+.wc-sub{font-size:.85rem;color:rgba(255,255,255,.55);line-height:1.65}
+.why-nums{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.wn-card{
+  background:rgba(255,255,255,.05);border:1px solid var(--border);
+  border-radius:var(--r);padding:26px;text-align:center;
+}
+.wn-card.wide{grid-column:span 2;background:rgba(201,168,76,.08);border-color:rgba(201,168,76,.18)}
+.wn-num{
+  font-family:'Cormorant Garamond',serif;font-size:3rem;
+  font-weight:700;color:var(--gold);line-height:1;
+}
+.wn-lbl{font-size:.75rem;color:rgba(255,255,255,.5);margin-top:7px;letter-spacing:.06em}
+.wn-quote{
+  font-family:'Cormorant Garamond',serif;font-size:1.35rem;
+  font-style:italic;color:rgba(255,255,255,.65);line-height:1.55;
+}
+
+/* ======= TESTIMONIALS ======= */
+#testi{background:var(--cream)}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+.testi-card{
+  background:#fff;border:1.5px solid #E8EBF3;border-radius:20px;
+  padding:30px;transition:all .3s;position:relative;overflow:hidden;
+}
+.testi-card::before{
+  content:'"';position:absolute;top:14px;right:20px;
+  font-family:'Cormorant Garamond',serif;font-size:5rem;color:#F0F2F8;
+  font-weight:700;line-height:1;
+}
+.testi-card:hover{transform:translateY(-5px);box-shadow:0 16px 48px rgba(35,86,200,.1);border-color:var(--sky)}
+.t-stars{color:var(--gold);font-size:.85rem;margin-bottom:14px;letter-spacing:2px}
+.t-text{font-size:.88rem;color:var(--muted);line-height:1.75;margin-bottom:20px}
+.t-author{display:flex;align-items:center;gap:12px}
+.t-av{
+  width:40px;height:40px;border-radius:50%;background:var(--g-blue);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Cormorant Garamond',serif;font-weight:700;color:#fff;font-size:.95rem;
+  flex-shrink:0;
+}
+.t-name{font-size:.88rem;font-weight:700;color:var(--navy)}
+.t-loc{font-size:.75rem;color:var(--muted)}
+
+/* ======= TEAM ======= */
+#team{background:#fff}
+.team-grid{
+  display:grid;grid-template-columns:repeat(2,1fr);
+  gap:28px;max-width:760px;margin:56px auto 0;
+}
+.team-card{
+  border-radius:20px;overflow:hidden;
+  box-shadow:0 8px 32px rgba(7,14,32,.08);transition:all .3s;
+}
+.team-card:hover{transform:translateY(-6px);box-shadow:0 20px 56px rgba(7,14,32,.14)}
+.tc-head{
+  background:var(--g-dark);padding:36px 28px 28px;text-align:center;position:relative;
+}
+.tc-head::after{
+  content:'';position:absolute;bottom:0;left:0;right:0;height:40px;
+  background:var(--white);clip-path:ellipse(55% 40px at 50% 40px);
+}
+.tc-av{
+  width:76px;height:76px;border-radius:50%;background:var(--g-gold);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Cormorant Garamond',serif;font-size:1.7rem;font-weight:700;color:var(--navy);
+  margin:0 auto 14px;border:3px solid rgba(255,255,255,.15);
+}
+.tc-name{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:700;color:#fff}
+.tc-role{font-size:.78rem;color:var(--gold);font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-top:4px}
+.tc-body{background:#fff;padding:24px 28px}
+.tc-contact{display:flex;flex-direction:column;gap:10px}
+.tc-row{display:flex;align-items:center;gap:10px;font-size:.85rem;color:var(--muted)}
+.tc-row i{color:var(--blue);width:14px}
+
+/* ======= PAYMENT ======= */
+#payment{background:var(--cream)}
+.pay-wrap{max-width:660px;margin:52px auto 0}
+.pay-card{
+  background:#fff;border-radius:22px;overflow:hidden;
+  box-shadow:0 20px 64px rgba(7,14,32,.1);border:1px solid #E8EBF3;
+}
+.pay-head{
+  background:var(--g-dark);padding:34px 36px;text-align:center;
+}
+.pay-head h3{
+  font-family:'Cormorant Garamond',serif;font-size:1.7rem;
+  font-weight:700;color:#fff;margin-bottom:7px;
+}
+.pay-head p{font-size:.9rem;color:rgba(255,255,255,.6)}
+.pay-body{padding:36px}
+.fgrp{margin-bottom:20px}
+.flbl{display:block;font-size:.82rem;font-weight:700;color:var(--navy);margin-bottom:7px;letter-spacing:.02em}
+.finput{
+  width:100%;padding:13px 16px;border:1.5px solid #E0E4EF;border-radius:11px;
+  font-size:.93rem;font-family:'DM Sans',sans-serif;color:var(--ink);
+  transition:border .2s,box-shadow .2s;outline:none;appearance:none;
+  background:#fff;
+}
+.finput:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(35,86,200,.1)}
+.finput option{background:#fff}
+.amt-chips{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-bottom:12px}
+.amt-chip{
+  background:#F0F2F8;border:1.5px solid transparent;border-radius:10px;
+  padding:11px 8px;text-align:center;cursor:pointer;
+  font-weight:700;font-size:.9rem;color:#5b6585;transition:all .2s;
+  font-family:'DM Sans',sans-serif;
+}
+.amt-chip:hover,.amt-chip.active{
+  background:rgba(35,86,200,.08);border-color:var(--blue);color:var(--blue);
+}
+.btn-pay{
+  width:100%;background:var(--g-dark);color:#fff;padding:16px;
+  border-radius:12px;border:none;font-size:1rem;font-weight:700;
+  cursor:pointer;transition:all .3s;display:flex;align-items:center;
+  justify-content:center;gap:10px;font-family:'DM Sans',sans-serif;margin-top:6px;
+}
+.btn-pay:hover{transform:translateY(-2px);box-shadow:0 12px 32px rgba(7,14,32,.25)}
+.pay-trust{
+  display:flex;align-items:center;justify-content:center;gap:8px;
+  margin-top:14px;font-size:.78rem;color:var(--muted);
+}
+.rzp-badge{
+  display:flex;align-items:center;justify-content:center;gap:6px;
+  margin-top:10px;font-size:.75rem;color:var(--muted);
+}
+.rzp-badge strong{color:var(--blue)}
+
+/* ======= CONTACT ======= */
+#contact{background:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:52px}
+.c-cards{display:flex;flex-direction:column;gap:18px}
+.c-card{
+  display:flex;gap:16px;padding:20px;background:var(--cream);
+  border-radius:var(--r);transition:all .3s;border:1px solid transparent;
+}
+.c-card:hover{border-color:rgba(35,86,200,.2);transform:translateX(5px)}
+.c-icon{
+  width:46px;height:46px;border-radius:12px;background:var(--g-blue);
+  display:flex;align-items:center;justify-content:center;
+  color:#fff;font-size:1.1rem;flex-shrink:0;
+}
+.c-ttl{font-size:.88rem;font-weight:700;color:var(--navy);margin-bottom:3px}
+.c-val{font-size:.85rem;color:var(--muted);line-height:1.6}
+.c-form{
+  background:var(--cream);border-radius:20px;padding:36px;
+}
+.c-form h3{
+  font-family:'Cormorant Garamond',serif;font-size:1.45rem;
+  font-weight:700;color:var(--navy);margin-bottom:22px;
+}
+.btn-sub{
+  width:100%;background:var(--g-blue);color:#fff;padding:14px;
+  border-radius:11px;border:none;font-size:.95rem;font-weight:700;
+  cursor:pointer;transition:all .3s;font-family:'DM Sans',sans-serif;
+  display:flex;align-items:center;justify-content:center;gap:8px;
+}
+.btn-sub:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(35,86,200,.3)}
+
+/* ======= FOOTER ======= */
+footer{background:var(--ink);color:#fff;padding:64px 0 24px}
+.foot-grid{
+  display:grid;grid-template-columns:2fr 1fr 1fr;gap:56px;
+  padding-bottom:40px;border-bottom:1px solid var(--border);
+}
+.f-logo{
+  font-family:'Cormorant Garamond',serif;font-size:1.85rem;
+  font-weight:700;color:#fff;margin-bottom:14px;
+}
+.f-logo em{color:var(--gold);font-style:normal}
+.f-desc{font-size:.85rem;color:rgba(255,255,255,.45);line-height:1.8;margin-bottom:20px}
+.f-tagline{
+  font-family:'Cormorant Garamond',serif;font-size:1rem;
+  font-style:italic;color:var(--gold);margin-bottom:20px;
+}
+.f-socials{display:flex;gap:10px}
+.fsoc{
+  width:38px;height:38px;border-radius:10px;
+  background:rgba(255,255,255,.07);border:1px solid var(--border);
+  display:flex;align-items:center;justify-content:center;
+  color:rgba(255,255,255,.55);font-size:.9rem;text-decoration:none;
+  transition:all .25s;
+}
+.fsoc:hover{background:var(--blue);border-color:var(--blue);color:#fff;transform:translateY(-3px)}
+.f-head{
+  font-size:.72rem;font-weight:700;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--gold);margin-bottom:18px;
+}
+.f-links{list-style:none;display:flex;flex-direction:column;gap:10px}
+.f-links a{color:rgba(255,255,255,.45);text-decoration:none;font-size:.85rem;transition:color .2s}
+.f-links a:hover{color:var(--gold)}
+.foot-bot{
+  display:flex;justify-content:space-between;align-items:center;
+  padding-top:22px;font-size:.78rem;color:rgba(255,255,255,.3);flex-wrap:wrap;gap:10px;
+}
+
+/* ======= SCROLL TOP ======= */
+#stb{
+  position:fixed;bottom:28px;right:28px;z-index:700;
+  width:46px;height:46px;border-radius:50%;background:var(--g-blue);
+  border:none;color:#fff;font-size:.9rem;cursor:pointer;
+  opacity:0;visibility:hidden;transition:all .3s;
+  box-shadow:0 8px 24px rgba(35,86,200,.35);
+}
+#stb.show{opacity:1;visibility:visible}
+#stb:hover{transform:translateY(-4px)}
+
+/* ======= TOAST ======= */
+.toast{
+  position:fixed;bottom:30px;left:50%;z-index:9000;
+  transform:translateX(-50%) translateY(80px);
+  background:var(--navy);color:#fff;padding:13px 24px;
+  border-radius:50px;font-size:.85rem;font-weight:600;
+  border-left:3px solid var(--gold);
+  transition:transform .35s ease;pointer-events:none;white-space:nowrap;
+}
+.toast.up{transform:translateX(-50%) translateY(0)}
+
+/* ======= RESPONSIVE ======= */
+@media(max-width:960px){
+  .hero-wrap{grid-template-columns:1fr}
+  .hero-card{display:none}
+  .h-title{font-size:2.5rem}
+  .about-grid,.why-grid,.contact-grid,.svc-grid,.foot-grid{grid-template-columns:1fr;gap:36px}
+  .testi-grid{grid-template-columns:1fr}
+  .team-grid{grid-template-columns:1fr;max-width:400px}
+  .hamburger{display:flex}
+  .n-links{
+    position:fixed;top:0;right:-280px;width:260px;height:100vh;
+    background:var(--ink);flex-direction:column;justify-content:center;
+    padding:40px 28px;gap:22px;transition:right .3s;z-index:900;
+  }
+  .n-links.open{right:0}
+}
+@media(max-width:480px){
+  section{padding:64px 0}
+  .h-stats{grid-template-columns:1fr 1fr}
+  .amt-chips{grid-template-columns:repeat(3,1fr)}
+  .foot-bot{justify-content:center;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader">
+  <div class="ld-logo">AHB <em>&</em> CO.</div>
+  <div class="ld-bar"><div class="ld-fill"></div></div>
+</div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-wrap">
+    <a href="#hero" class="n-logo">AHB <em>&</em> CO.</a>
+    <ul class="n-links" id="nlinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#testi">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#payment" class="n-pay">Pay Now</a></li>
+    </ul>
+    <button class="hamburger" id="ham" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow g1"></div>
+  <div class="hero-glow g2"></div>
+  <div class="hero-wrap">
+    <div class="h-left">
+      <div class="h-eyebrow"><i class="fas fa-shield-halved"></i> Srinagar's Trusted Consultants</div>
+      <h1 class="h-title">
+        Numbers You Trust.<br>
+        <span class="gold-line">Growth You Deserve.</span>
+      </h1>
+      <p class="h-sub">Premier Accounts &amp; Tax Consultancy in Srinagar, J&amp;K. From ITR filing to GST, TDS, and business advisory — complete financial solutions with integrity.</p>
+      <div class="h-btns">
+        <a href="#payment" class="btn-gold"><i class="fas fa-file-invoice-dollar"></i> Book Consultation</a>
+        <a href="#services" class="btn-ghost"><i class="fas fa-chevron-right"></i> Our Services</a>
+      </div>
+      <div class="h-stats">
+        <div class="h-stat">
+          <div class="h-stat-n" id="cnt1">0+</div>
+          <div class="h-stat-l">Happy Clients</div>
+        </div>
+        <div class="h-stat">
+          <div class="h-stat-n" id="cnt2">0+</div>
+          <div class="h-stat-l">Years Active</div>
+        </div>
+        <div class="h-stat">
+          <div class="h-stat-n">100%</div>
+          <div class="h-stat-l">Compliance Rate</div>
+        </div>
+      </div>
+    </div>
+    <div class="h-right">
+      <div class="hero-card">
+        <div class="hc-label"><i class="fas fa-briefcase"></i> &nbsp;Core Services</div>
+        <div class="hc-pills">
+          <span class="hc-pill">Tax Return Filing</span>
+          <span class="hc-pill">Accounting</span>
+          <span class="hc-pill">GST Services</span>
+          <span class="hc-pill">TDS Returns</span>
+          <span class="hc-pill">Business Advisory</span>
+          <span class="hc-pill">Bookkeeping</span>
+        </div>
+        <div class="hc-info">
+          <div class="hc-row"><div class="hc-icon"><i class="fas fa-location-dot"></i></div>2nd Floor, J&amp;K Bank Complex, Fateh Kadal, Srinagar 190002</div>
+          <div class="hc-row"><div class="hc-icon"><i class="fas fa-phone"></i></div>9469989130 &nbsp;|&nbsp; 9469596114</div>
+          <div class="hc-row"><div class="hc-icon"><i class="fas fa-envelope"></i></div>ahbandco@gmail.com</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-track" id="ticker">
+    <span class="ticker-item"><span class="ticker-dot"></span>Tax Return Filing</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>GST &amp; TDS Services</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Accounting &amp; Bookkeeping</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Business Advisory</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Accurate. Trusted. Always.</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Maximum Refunds</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Compliant &amp; Confidential</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Plan Today. Save Tomorrow.</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Tax Return Filing</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>GST &amp; TDS Services</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Accounting &amp; Bookkeeping</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Business Advisory</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Accurate. Trusted. Always.</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Maximum Refunds</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Compliant &amp; Confidential</span>
+    <span class="ticker-item"><span class="ticker-dot"></span>Plan Today. Save Tomorrow.</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-vis">
+        <div class="about-main">
+          <div class="am-icon"><i class="fas fa-chart-line"></i></div>
+          <div class="am-title">Your Trusted Financial Partners in J&amp;K</div>
+          <div class="am-sub">Delivering accurate, compliant financial solutions with integrity from the heart of Srinagar since our founding.</div>
+          <div class="am-nums">
+            <div class="am-num"><strong>500+</strong><span>Clients Served</span></div>
+            <div class="am-num"><strong>10+</strong><span>Years Active</span></div>
+            <div class="am-num"><strong>₹5Cr+</strong><span>Refunds Secured</span></div>
+          </div>
+        </div>
+        <div class="about-float">
+          <div class="af-icon"><i class="fas fa-shield-check"></i></div>
+          <div class="af-text"><strong>100%</strong><span>Compliant &amp; Confidential</span></div>
+        </div>
+      </div>
+      <div class="about-content">
+        <div class="s-badge">About Us</div>
+        <h2 class="s-title">Accurate. Trusted.<br><em>Always.</em></h2>
+        <p class="s-sub">AHB &amp; CO. is a premier accounts and tax consultancy based in Srinagar, J&amp;K. We specialise in smart, accurate, and compliant financial solutions for individuals and businesses across the region.</p>
+        <p class="s-sub" style="margin-top:14px"><em><strong>"Accurate Today. Stronger Tomorrow"</strong></em> — our commitment to precision, growth, and lasting value for every client we serve.</p>
+        <div class="about-checks">
+          <div class="ach"><div class="ach-dot"><i class="fas fa-check"></i></div>GST Compliant Filings</div>
+          <div class="ach"><div class="ach-dot"><i class="fas fa-check"></i></div>100% Confidential</div>
+          <div class="ach"><div class="ach-dot"><i class="fas fa-check"></i></div>Expert Consultants</div>
+          <div class="ach"><div class="ach-dot"><i class="fas fa-check"></i></div>Timely Returns</div>
+          <div class="ach"><div class="ach-dot"><i class="fas fa-check"></i></div>Maximum Refunds</div>
+          <div class="ach"><div class="ach-dot"><i class="fas fa-check"></i></div>Business Advisory</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="center">
+      <div class="s-badge">What We Offer</div>
+      <h2 class="s-title">Complete <em>Tax &amp; Financial</em> Solutions</h2>
+      <p class="s-sub center">Smart advice, accurate accounts, and maximum refunds — everything your finances need.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-card">
+        <div class="svc-icon ic-b"><i class="fas fa-file-invoice"></i></div>
+        <h3 class="svc-title">Tax Return Filing</h3>
+        <p class="svc-body">Accurate and timely ITR filing for individuals, salaried employees, businesses, and firms. We maximise every legal deduction to ensure the highest refund and full compliance.</p>
+        <div class="svc-tags">
+          <span class="svc-tag">ITR Filing</span>
+          <span class="svc-tag">Income Tax</span>
+          <span class="svc-tag">Refund Processing</span>
+          <span class="svc-tag">Advance Tax</span>
+        </div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon ic-g"><i class="fas fa-calculator"></i></div>
+        <h3 class="svc-title">Accounting &amp; Bookkeeping</h3>
+        <p class="svc-body">Complete accounting services with precision bookkeeping, ledger management, and detailed financial reporting — keeping your books clean, current, and audit-ready.</p>
+        <div class="svc-tags">
+          <span class="svc-tag">Ledger Management</span>
+          <span class="svc-tag">Financial Statements</span>
+          <span class="svc-tag">Tally Prime</span>
+          <span class="svc-tag">Balance Sheet</span>
+        </div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon ic-d"><i class="fas fa-receipt"></i></div>
+        <h3 class="svc-title">GST &amp; TDS Services</h3>
+        <p class="svc-body">End-to-end GST registration, GSTR filing, and reconciliation. Expert TDS deduction, deposit, and return filing — zero penalties, zero stress, every deadline met.</p>
+        <div class="svc-tags">
+          <span class="svc-tag">GSTR-1 &amp; GSTR-3B</span>
+          <span class="svc-tag">TDS Returns</span>
+          <span class="svc-tag">GST Reconciliation</span>
+          <span class="svc-tag">E-way Bills</span>
+        </div>
+      </div>
+      <div class="svc-card">
+        <div class="svc-icon ic-gr"><i class="fas fa-chart-pie"></i></div>
+        <h3 class="svc-title">Business Advisory Solutions</h3>
+        <p class="svc-body">Strategic financial advisory tailored for businesses in J&amp;K. Tax planning, entity registration, compliance management, and growth-oriented financial strategies.</p>
+        <div class="svc-tags">
+          <span class="svc-tag">Tax Planning</span>
+          <span class="svc-tag">Firm Registration</span>
+          <span class="svc-tag">Compliance</span>
+          <span class="svc-tag">Financial Strategy</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="wrap">
+    <div>
+      <div class="s-badge gold">Why Choose Us</div>
+      <h2 class="s-title wh">Your Trust, <em>Our Commitment</em></h2>
+      <p class="s-sub wh">We don't just manage numbers — we build lasting financial partnerships.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-items">
+        <div class="why-card">
+          <div class="wc-icon"><i class="fas fa-user-shield"></i></div>
+          <div><div class="wc-title">Expert &amp; Dedicated Team</div><div class="wc-sub">Our consultants bring years of expertise in Indian taxation and J&amp;K-specific laws, ensuring you receive the most reliable, up-to-date advice.</div></div>
+        </div>
+        <div class="why-card">
+          <div class="wc-icon"><i class="fas fa-clock"></i></div>
+          <div><div class="wc-title">Always On Time</div><div class="wc-sub">All filings, returns, and compliance requirements met well before deadlines. Zero late fees, zero penalties, zero last-minute stress.</div></div>
+        </div>
+        <div class="why-card">
+          <div class="wc-icon"><i class="fas fa-lock"></i></div>
+          <div><div class="wc-title">Strictly Confidential</div><div class="wc-sub">Your financial data is handled with the highest level of privacy and security. Our processes are 100% confidential — your trust is our foundation.</div></div>
+        </div>
+        <div class="why-card">
+          <div class="wc-icon"><i class="fas fa-hand-holding-dollar"></i></div>
+          <div><div class="wc-title">Maximum Savings</div><div class="wc-sub">We identify every legal deduction and exemption to maximise refunds, minimise tax liability, and keep more money in your pocket.</div></div>
+        </div>
+      </div>
+      <div class="why-nums">
+        <div class="wn-card wide">
+          <div class="wn-quote">"Plan Today. Save Tomorrow. Grow Together."</div>
+        </div>
+        <div class="wn-card">
+          <div class="wn-num">500+</div>
+          <div class="wn-lbl">Clients Served</div>
+        </div>
+        <div class="wn-card">
+          <div class="wn-num">10+</div>
+          <div class="wn-lbl">Years of Experience</div>
+        </div>
+        <div class="wn-card">
+          <div class="wn-num">₹5Cr+</div>
+          <div class="wn-lbl">Refunds Secured</div>
+        </div>
+        <div class="wn-card">
+          <div class="wn-num">100%</div>
+          <div class="wn-lbl">On-time Filings</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testi">
+  <div class="wrap">
+    <div class="center">
+      <div class="s-badge">Client Reviews</div>
+      <h2 class="s-title">What Our <em>Clients Say</em></h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="t-stars">★★★★★</div>
+        <p class="t-text">AHB &amp; CO. helped me file my ITR accurately and got me an excellent refund this year. Their team is professional, prompt, and very knowledgeable about J&amp;K taxation rules.</p>
+        <div class="t-author"><div class="t-av">RT</div><div><div class="t-name">Riyaz Ahmad Teli</div><div class="t-loc">Business Owner, Srinagar</div></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="t-stars">★★★★★</div>
+        <p class="t-text">Outstanding GST services! They handled our entire GSTR reconciliation without any issues. Very trustworthy, always available for queries, and never miss a deadline. Highly recommend!</p>
+        <div class="t-author"><div class="t-av">SM</div><div><div class="t-name">Shazia Mir</div><div class="t-loc">Shop Owner, Lal Chowk</div></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="t-stars">★★★★★</div>
+        <p class="t-text">Best accounts consultants in Srinagar — no doubt. They've been managing our firm's accounts and TDS filings for years. Accurate, confidential, and incredibly reliable professionals.</p>
+        <div class="t-author"><div class="t-av">FK</div><div><div class="t-name">Farooq Khawaja</div><div class="t-loc">Textile Merchant, Fateh Kadal</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team">
+  <div class="wrap">
+    <div class="center">
+      <div class="s-badge">Our Team</div>
+      <h2 class="s-title">Meet the <em>Experts</em></h2>
+      <p class="s-sub center">The dedicated professionals behind AHB &amp; CO.'s trusted consultancy.</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="tc-head">
+          <div class="tc-av">AH</div>
+          <div class="tc-name">Adil Hassan</div>
+          <div class="tc-role">Accounts &amp; Tax Consultant</div>
+        </div>
+        <div class="tc-body">
+          <div class="tc-contact">
+            <div class="tc-row"><i class="fas fa-envelope"></i> aadilhassanbhat1437@gmail.com</div>
+            <div class="tc-row"><i class="fas fa-phone"></i> 9469596114</div>
+          </div>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="tc-head">
+          <div class="tc-av">AM</div>
+          <div class="tc-name">Aman Mir</div>
+          <div class="tc-role">Assistant Manager</div>
+        </div>
+        <div class="tc-body">
+          <div class="tc-contact">
+            <div class="tc-row"><i class="fas fa-envelope"></i> miraman1948@gmail.com</div>
+            <div class="tc-row"><i class="fas fa-phone"></i> 6006341775</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PAYMENT -->
+<section id="payment">
+  <div class="wrap">
+    <div class="center">
+      <div class="s-badge">Pay Online</div>
+      <h2 class="s-title">Secure <em>Payment Portal</em></h2>
+      <p class="s-sub center">Pay for consultations, tax filings, and services securely via Razorpay — UPI, cards, net banking accepted.</p>
+    </div>
+    <div class="pay-wrap">
+      <div class="pay-card">
+        <div class="pay-head">
+          <h3>Make a Payment</h3>
+          <p>Fast, secure &amp; hassle-free online payment</p>
+        </div>
+        <div class="pay-body">
+          <div class="fgrp">
+            <label class="flbl">Full Name</label>
+            <input type="text" id="pName" class="finput" placeholder="Enter your full name">
+          </div>
+          <div class="fgrp">
+            <label class="flbl">Email Address</label>
+            <input type="email" id="pEmail" class="finput" placeholder="your@email.com">
+          </div>
+          <div class="fgrp">
+            <label class="flbl">Phone Number</label>
+            <input type="tel" id="pPhone" class="finput" placeholder="10-digit mobile number">
+          </div>
+          <div class="fgrp">
+            <label class="flbl">Select Service</label>
+            <select id="pService" class="finput">
+              <option value="">Choose a service...</option>
+              <option>Tax Return Filing (ITR)</option>
+              <option>Accounting &amp; Bookkeeping</option>
+              <option>GST Registration</option>
+              <option>GST Filing — GSTR-1/3B</option>
+              <option>TDS Return Filing</option>
+              <option>Business Advisory Consultation</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="fgrp">
+            <label class="flbl">Select Amount (₹)</label>
+            <div class="amt-chips">
+              <div class="amt-chip" onclick="setAmt(500,this)">₹500</div>
+              <div class="amt-chip" onclick="setAmt(1000,this)">₹1,000</div>
+              <div class="amt-chip" onclick="setAmt(2000,this)">₹2,000</div>
+              <div class="amt-chip" onclick="setAmt(5000,this)">₹5,000</div>
+              <div class="amt-chip" onclick="setAmt(10000,this)">₹10,000</div>
+              <div class="amt-chip" onclick="setAmt(null,this)">Custom</div>
+            </div>
+            <input type="number" id="pAmount" class="finput" placeholder="Enter amount in ₹" min="1">
+          </div>
+          <button class="btn-pay" onclick="doPayment()">
+            <i class="fas fa-lock"></i> Pay Securely via Razorpay
+          </button>
+          <div class="pay-trust">
+            <i class="fas fa-shield-halved" style="color:#10b981"></i>
+            256-bit SSL Encrypted · 100% Secure
+          </div>
+          <div class="rzp-badge">
+            <i class="fas fa-credit-card"></i>
+            Powered by <strong>Razorpay</strong> &nbsp;·&nbsp; UPI &nbsp;·&nbsp; Cards &nbsp;·&nbsp; Net Banking &nbsp;·&nbsp; Wallets
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div>
+      <div class="s-badge">Get In Touch</div>
+      <h2 class="s-title">Contact <em>AHB &amp; CO.</em></h2>
+      <p class="s-sub">We're here to answer your questions and provide the financial guidance you need.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="c-cards">
+        <div class="c-card">
+          <div class="c-icon"><i class="fas fa-location-dot"></i></div>
+          <div><div class="c-ttl">Our Office</div><div class="c-val">2nd Floor, J&amp;K Bank Complex,<br>Fateh Kadal, Srinagar 190002, J&amp;K</div></div>
+        </div>
+        <div class="c-card">
+          <div class="c-icon"><i class="fas fa-phone"></i></div>
+          <div><div class="c-ttl">Phone Numbers</div><div class="c-val">9469989130 (General)<br>9469596114 (Adil Hassan)<br>6006341775 (Aman Mir)</div></div>
+        </div>
+        <div class="c-card">
+          <div class="c-icon"><i class="fas fa-envelope"></i></div>
+          <div><div class="c-ttl">Email</div><div class="c-val">ahbandco@gmail.com<br>aadilhassanbhat1437@gmail.com</div></div>
+        </div>
+        <div class="c-card">
+          <div class="c-icon"><i class="fas fa-clock"></i></div>
+          <div><div class="c-ttl">Office Hours</div><div class="c-val">Monday – Saturday: 10:00 AM – 6:00 PM<br>Sunday: Closed</div></div>
+        </div>
+      </div>
+      <div class="c-form">
+        <h3>Send Us a Message</h3>
+        <div class="fgrp">
+          <label class="flbl">Your Name</label>
+          <input type="text" id="cName" class="finput" placeholder="Full name">
+        </div>
+        <div class="fgrp">
+          <label class="flbl">Email</label>
+          <input type="email" id="cEmail" class="finput" placeholder="your@email.com">
+        </div>
+        <div class="fgrp">
+          <label class="flbl">Phone</label>
+          <input type="tel" id="cPhone" class="finput" placeholder="Mobile number">
+        </div>
+        <div class="fgrp">
+          <label class="flbl">Message</label>
+          <textarea id="cMsg" class="finput" rows="4" placeholder="How can we help you?" style="resize:vertical"></textarea>
+        </div>
+        <button class="btn-sub" onclick="sendMsg()">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="f-logo">AHB <em>&</em> CO.</div>
+        <div class="f-tagline">"Numbers You Trust. Growth You Deserve."</div>
+        <p class="f-desc">Accounts &amp; Tax Consultants based in Srinagar, J&amp;K. Providing accurate, trusted, and compliant financial services for individuals and businesses across the region.</p>
+        <div class="f-socials">
+          <a href="mailto:ahbandco@gmail.com" class="fsoc"><i class="fas fa-envelope"></i></a>
+          <a href="tel:9469989130" class="fsoc"><i class="fas fa-phone"></i></a>
+          <a href="https://wa.me/919469989130" class="fsoc" target="_blank"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" class="fsoc"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="fsoc"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div>
+        <div class="f-head">Quick Links</div>
+        <ul class="f-links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why">Why Choose Us</a></li>
+          <li><a href="#team">Our Team</a></li>
+          <li><a href="#testi">Client Reviews</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#payment">Pay Online</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="f-head">Our Services</div>
+        <ul class="f-links">
+          <li><a href="#">ITR Filing</a></li>
+          <li><a href="#">Accounting</a></li>
+          <li><a href="#">Bookkeeping</a></li>
+          <li><a href="#">GST Registration</a></li>
+          <li><a href="#">GSTR Filing</a></li>
+          <li><a href="#">TDS Returns</a></li>
+          <li><a href="#">Business Advisory</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bot">
+      <span>© 2026 AHB &amp; CO. Accounts &amp; Tax Consultants. All rights reserved.</span>
+      <span>Fateh Kadal, Srinagar 190002, J&amp;K</span>
+    </div>
+  </div>
+</footer>
+
+<button id="stb" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+<div class="toast" id="toast"></div>
+
+<!-- Razorpay SDK -->
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+<script>
+// ============================================================
+// RAZORPAY CONFIGURATION
+// 1. Go to https://dashboard.razorpay.com/app/keys
+// 2. Copy your Key ID and paste it below
+// ============================================================
+const RZP_KEY = 'rzp_test_REPLACE_WITH_YOUR_KEY';
+
+// ---- LOADER ----
+window.addEventListener('load', () => {
+  setTimeout(() => document.getElementById('loader').classList.add('gone'), 1500);
+});
+
+// ---- NAV ----
+window.addEventListener('scroll', () => {
+  document.getElementById('navbar').classList.toggle('stuck', window.scrollY > 60);
+  document.getElementById('stb').classList.toggle('show', window.scrollY > 500);
+});
+document.getElementById('ham').addEventListener('click', () => {
+  document.getElementById('nlinks').classList.toggle('open');
+});
+document.querySelectorAll('.n-links a').forEach(a =>
+  a.addEventListener('click', () => document.getElementById('nlinks').classList.remove('open'))
+);
+
+// ---- COUNTER ----
+function counter(el, target, suffix) {
+  let n = 0, step = target / 60;
+  const t = setInterval(() => {
+    n = Math.min(n + step, target);
+    el.textContent = Math.floor(n) + suffix;
+    if (n >= target) clearInterval(t);
+  }, 25);
+}
+const obs = new IntersectionObserver(([e]) => {
+  if (e.isIntersecting) {
+    counter(document.getElementById('cnt1'), 500, '+');
+    counter(document.getElementById('cnt2'), 10, '+');
+    obs.disconnect();
+  }
+}, { threshold: 0.3 });
+obs.observe(document.getElementById('hero'));
+
+// ---- TOAST ----
+function toast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('up');
+  setTimeout(() => t.classList.remove('up'), 3500);
+}
+
+// ---- AMOUNT CHIPS ----
+function setAmt(val, el) {
+  document.querySelectorAll('.amt-chip').forEach(c => c.classList.remove('active'));
+  el.classList.add('active');
+  const inp = document.getElementById('pAmount');
+  if (val) { inp.value = val; } else { inp.value = ''; inp.focus(); }
+}
+
+// ---- RAZORPAY PAYMENT ----
+function doPayment() {
+  const name    = document.getElementById('pName').value.trim();
+  const email   = document.getElementById('pEmail').value.trim();
+  const phone   = document.getElementById('pPhone').value.trim();
+  const service = document.getElementById('pService').value;
+  const amount  = parseFloat(document.getElementById('pAmount').value);
+
+  if (!name)                    { toast('⚠️ Please enter your name'); return; }
+  if (!email || !email.includes('@')) { toast('⚠️ Please enter a valid email'); return; }
+  if (!phone || phone.length < 10)    { toast('⚠️ Please enter a valid phone number'); return; }
+  if (!service)                 { toast('⚠️ Please select a service'); return; }
+  if (!amount || amount < 1)    { toast('⚠️ Please enter a valid amount'); return; }
+
+  if (RZP_KEY.includes('REPLACE')) {
+    toast('🔑 Razorpay Key not configured yet. Contact AHB & CO. directly.');
+    return;
+  }
+
+  const rzp = new Razorpay({
+    key: RZP_KEY,
+    amount: Math.round(amount * 100),
+    currency: 'INR',
+    name: 'AHB & CO.',
+    description: service,
+    prefill: { name, email, contact: phone },
+    notes: { service, address: '2nd Floor, J&K Bank Complex, Fateh Kadal, Srinagar 190002' },
+    theme: { color: '#1A3272' },
+    handler(res) {
+      toast('✅ Payment Successful! ID: ' + res.razorpay_payment_id);
+    },
+    modal: { ondismiss() { toast('Payment cancelled.'); } }
+  });
+  rzp.on('payment.failed', r => toast('❌ Payment failed: ' + r.error.description));
+  rzp.open();
+}
+
+// ---- CONTACT ----
+function sendMsg() {
+  const n = document.getElementById('cName').value.trim();
+  const e = document.getElementById('cEmail').value.trim();
+  const m = document.getElementById('cMsg').value.trim();
+  if (!n || !e || !m) { toast('⚠️ Please fill all fields'); return; }
+  toast('✅ Message sent! We\'ll get back to you soon.');
+  ['cName','cEmail','cPhone','cMsg'].forEach(id => document.getElementById(id).value = '');
+}
+</script>
+</body>
+</html>
